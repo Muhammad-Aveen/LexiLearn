@@ -1,0 +1,23 @@
+<%@ Master Language="C#" MasterPageFile="~/Site.master" AutoEventWireup="true" CodeFile="Member.master.cs" Inherits="MemberMaster" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
+<div class="wrap member-shell">
+    <aside>
+        <nav class="side" aria-label="My learning">
+            <a class="side-link <%= Active("Dashboard.aspx") %>"<%= Current("Dashboard.aspx") %> href="<%= ResolveUrl("~/Member/Dashboard.aspx") %>">Dashboard</a>
+            <a class="side-link <%= Active("MyCourses.aspx", "Lesson.aspx") %>"<%= Current("MyCourses.aspx", "Lesson.aspx") %> href="<%= ResolveUrl("~/Member/MyCourses.aspx") %>">My courses</a>
+            <a class="side-link <%= Active("Flashcards.aspx") %>"<%= Current("Flashcards.aspx") %> href="<%= ResolveUrl("~/Member/Flashcards.aspx") %>">Flashcards</a>
+            <a class="side-link <%= Active("Games.aspx", "Play.aspx") %>"<%= Current("Games.aspx", "Play.aspx") %> href="<%= ResolveUrl("~/Member/Games.aspx") %>">Games</a>
+            <a class="side-link <%= Active("Quizzes.aspx", "Quiz.aspx") %>"<%= Current("Quizzes.aspx", "Quiz.aspx") %> href="<%= ResolveUrl("~/Member/Quizzes.aspx") %>">Quizzes</a>
+            <a class="side-link <%= Active("Forum.aspx", "ForumThread.aspx") %>"<%= Current("Forum.aspx", "ForumThread.aspx") %> href="<%= ResolveUrl("~/Member/Forum.aspx") %>">Forum</a>
+            <a class="side-link <%= Active("Leaderboard.aspx") %>"<%= Current("Leaderboard.aspx") %> href="<%= ResolveUrl("~/Member/Leaderboard.aspx") %>">Leaderboard</a>
+            <a class="side-link <%= Active("Progress.aspx") %>"<%= Current("Progress.aspx") %> href="<%= ResolveUrl("~/Member/Progress.aspx") %>">Progress</a>
+            <a class="side-link" href="<%= ResolveUrl("~/Public/Courses.aspx") %>">Browse courses</a>
+            <a class="side-link <%= Active("Profile.aspx") %>"<%= Current("Profile.aspx") %> href="<%= ResolveUrl("~/Member/Profile.aspx") %>">Profile</a>
+        </nav>
+    </aside>
+    <div class="member-main">
+        <asp:ContentPlaceHolder ID="MemberContent" runat="server" />
+    </div>
+</div>
+</asp:Content>

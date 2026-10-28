@@ -1,0 +1,37 @@
+<%@ Master Language="C#" MasterPageFile="~/Site.master" AutoEventWireup="true" CodeFile="Admin.master.cs" Inherits="AdminMaster" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="MainContent" runat="server">
+<div class="admin-shell">
+    <aside class="admin-side">
+        <nav aria-label="Admin">
+            <span class="admin-tag">Admin area</span>
+            <a class="aside-link <%= Active("Default.aspx") %>"<%= Current("Default.aspx") %> href="<%= ResolveUrl("~/Admin/Default.aspx") %>">Dashboard</a>
+
+            <div class="aside-h">Content</div>
+            <a class="aside-link <%= Active("Languages.aspx") %>"<%= Current("Languages.aspx") %> href="<%= ResolveUrl("~/Admin/Languages.aspx") %>">Languages</a>
+            <a class="aside-link <%= Active("Courses.aspx") %>"<%= Current("Courses.aspx") %> href="<%= ResolveUrl("~/Admin/Courses.aspx") %>">Courses</a>
+            <a class="aside-link <%= Active("Lessons.aspx") %>"<%= Current("Lessons.aspx") %> href="<%= ResolveUrl("~/Admin/Lessons.aspx") %>">Lessons</a>
+            <a class="aside-link <%= Active("Vocabulary.aspx") %>"<%= Current("Vocabulary.aspx") %> href="<%= ResolveUrl("~/Admin/Vocabulary.aspx") %>">Vocabulary</a>
+            <a class="aside-link <%= Active("Quizzes.aspx", "Questions.aspx") %>"<%= Current("Quizzes.aspx", "Questions.aspx") %> href="<%= ResolveUrl("~/Admin/Quizzes.aspx") %>">Quizzes</a>
+            <a class="aside-link <%= Active("Badges.aspx") %>"<%= Current("Badges.aspx") %> href="<%= ResolveUrl("~/Admin/Badges.aspx") %>">Badges</a>
+
+            <div class="aside-h">People</div>
+            <a class="aside-link <%= Active("Members.aspx") %>"<%= Current("Members.aspx") %> href="<%= ResolveUrl("~/Admin/Members.aspx") %>">Members</a>
+            <a class="aside-link <%= Active("AdminTeam.aspx") %>"<%= Current("AdminTeam.aspx") %> href="<%= ResolveUrl("~/Admin/AdminTeam.aspx") %>">Admin team</a>
+
+            <div class="aside-h">Community</div>
+            <a class="aside-link <%= Active("Forum.aspx") %>"<%= Current("Forum.aspx") %> href="<%= ResolveUrl("~/Admin/Forum.aspx") %>">Forum moderation<asp:Literal ID="litReports" runat="server" /></a>
+            <a class="aside-link <%= Active("Messages.aspx") %>"<%= Current("Messages.aspx") %> href="<%= ResolveUrl("~/Admin/Messages.aspx") %>">Messages<asp:Literal ID="litMessages" runat="server" /></a>
+            <a class="aside-link <%= Active("Reminders.aspx") %>"<%= Current("Reminders.aspx") %> href="<%= ResolveUrl("~/Admin/Reminders.aspx") %>">Reminders</a>
+            <a class="aside-link <%= Active("Announcements.aspx") %>"<%= Current("Announcements.aspx") %> href="<%= ResolveUrl("~/Admin/Announcements.aspx") %>">Announcements</a>
+            <a class="aside-link <%= Active("ActivityLog.aspx") %>"<%= Current("ActivityLog.aspx") %> href="<%= ResolveUrl("~/Admin/ActivityLog.aspx") %>">Activity log</a>
+
+            <div class="aside-h">You</div>
+            <a class="aside-link <%= Active("MyAccount.aspx") %>"<%= Current("MyAccount.aspx") %> href="<%= ResolveUrl("~/Admin/MyAccount.aspx") %>">My account</a>
+        </nav>
+    </aside>
+    <div class="admin-main">
+        <asp:ContentPlaceHolder ID="AdminContent" runat="server" />
+    </div>
+</div>
+</asp:Content>
